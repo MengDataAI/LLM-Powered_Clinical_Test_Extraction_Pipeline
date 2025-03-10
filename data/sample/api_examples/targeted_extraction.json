@@ -1,0 +1,6 @@
+{
+    "note_text": "PATIENT ENCOUNTER NOTE\nDate: 2025-01-15\nPatient ID: PT12345 (De-identified)\n\nCHIEF COMPLAINT:\nPatient presents with persistent cough for 2 weeks, fatigue, and mild fever.\n\nMEDICATIONS:\n- Lisinopril 10mg daily\n- Albuterol inhaler PRN\n- Fluticasone nasal spray PRN\n- Loratadine 10mg daily during allergy season\n\nASSESSMENT:\n1. Community-acquired pneumonia, right lower lobe\n2. Acute bronchitis with asthma exacerbation\n3. Hypertension, controlled",
+    "extraction_type": "targeted",
+    "target_category": "medications",
+    "fields": []
+  }

@@ -1,0 +1,30 @@
+{
+    "extracted_data": {
+      "patient_demographics": {
+        "age": "45-year-old",
+        "gender": "male"
+      },
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "10mg",
+          "frequency": "daily",
+          "route": null
+        },
+        {
+          "name": "Albuterol inhaler",
+          "dosage": null,
+          "frequency": "PRN",
+          "route": "inhalation"
+        }
+      ],
+      "vital_signs": {
+        "temperature": "99.8°F",
+        "blood_pressure": "138/82",
+        "heart_rate": "88",
+        "respiratory_rate": "18",
+        "oxygen_saturation": "97% on room air"
+      }
+    },
+    "validation_type": "comprehensive"
+  }

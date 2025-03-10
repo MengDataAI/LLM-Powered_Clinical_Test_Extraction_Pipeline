@@ -1,0 +1,5 @@
+{
+    "note1": "PATIENT ENCOUNTER NOTE\nDate: 2025-01-15\nPatient ID: PT12345\n\nVITAL SIGNS:\nBP: 138/82, HR: 88, Temp: 99.8°F\n\nASSESSMENT:\n1. Community-acquired pneumonia\n2. Hypertension, controlled\n\nMEDICATIONS:\n- Lisinopril 10mg daily\n- Albuterol inhaler PRN",
+    "note2": "PATIENT ENCOUNTER NOTE\nDate: 2025-01-22\nPatient ID: PT12345\n\nVITAL SIGNS:\nBP: 132/78, HR: 76, Temp: 98.6°F\n\nASSESSMENT:\n1. Resolving pneumonia\n2. Hypertension, controlled\n\nMEDICATIONS:\n- Lisinopril 10mg daily\n- Albuterol inhaler PRN (as needed)",
+    "comparison_categories": ["vital_signs", "assessment", "medications"]
+  }

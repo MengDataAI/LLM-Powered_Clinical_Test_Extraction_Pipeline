@@ -1,0 +1,55 @@
+PATIENT ENCOUNTER NOTE
+Date: 2025-01-15
+Patient ID: PT12345 (De-identified)
+
+CHIEF COMPLAINT:
+Patient presents with persistent cough for 2 weeks, fatigue, and mild fever.
+
+HISTORY OF PRESENT ILLNESS:
+45-year-old individual with 2-week history of productive cough with yellow-green sputum, intermittent fever (max 100.4°F), fatigue, and decreased appetite. Denies chest pain, shortness of breath at rest, or hemoptysis. Reports mild wheezing with exertion. Has tried over-the-counter cough suppressants with minimal relief.
+
+PAST MEDICAL HISTORY:
+- Asthma (diagnosed 2015)
+- Hypertension (diagnosed 2018)
+- Seasonal allergies
+
+MEDICATIONS:
+- Lisinopril 10mg daily
+- Albuterol inhaler PRN
+- Fluticasone nasal spray PRN
+- Loratadine 10mg daily during allergy season
+
+ALLERGIES:
+- Penicillin (hives)
+- Sulfa drugs (rash)
+
+PHYSICAL EXAMINATION:
+Vitals: Temp 99.8°F, BP 138/82, HR 88, RR 18, O2 Sat 97% on room air
+General: Alert, oriented, mild distress with episodes of coughing
+HEENT: Oropharynx mildly erythematous, no exudate
+Neck: No lymphadenopathy
+Lungs: Scattered rhonchi bilaterally, occasional wheezes on forced expiration
+Cardiovascular: Regular rate and rhythm, no murmurs
+Abdomen: Soft, non-tender, non-distended
+
+LABORATORY RESULTS:
+CBC: WBC 12.5, otherwise normal
+CMP: Within normal limits
+Chest X-ray: Patchy infiltrates in right lower lobe
+
+ASSESSMENT:
+1. Community-acquired pneumonia, right lower lobe
+2. Acute bronchitis with asthma exacerbation
+3. Hypertension, controlled
+
+PLAN:
+1. Azithromycin 500mg on day 1, then 250mg daily for 4 days
+2. Prednisone 40mg daily for 5 days
+3. Increase albuterol inhaler to every 4-6 hours as needed
+4. Continue current hypertension medication
+5. Follow up in 7 days or sooner if symptoms worsen
+6. Consider pulmonary function testing at follow-up visit
+7. Advised to rest, increase fluid intake, and monitor temperature
+
+ADDITIONAL NOTES:
+Patient educated on signs of worsening respiratory status that would warrant immediate medical attention. Provided with work excuse note for 3 days.
